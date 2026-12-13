@@ -1,0 +1,135 @@
+
+========================================
+PIPELINE START: 2026-12-13 19:06:37
+========================================
+[1/3] Extracting data...
+================================
+DATA INGESTION
+Tanggal: 2026-12-13
+================================
+[OK] Koneksi jaringan tersedia
+Connection to open-rates.currencyfreaks.com (2.29.135.179) 443 port [tcp/https] succeeded!
+[OK] Port tersedia
+[BERHASIL!] Server API dapat diakses
+[INFO] Mengambil data...
+[OK] Data berhasil diambil
+EXTRACT SELESAI
+Jumlah mata uang: 170
+Mata uang dasar: IDR
+Tanggal data: 2026-12-13
+Lokasi file: /home/vboxuser/Proyek_UAS_WSOJ/data/raw/2026-12-13/currency.json
+DATA INGESTION SELESAI
+[2/3] Transforming data...
+==========================================
+ DATA CLEANING & TRANSFORMATION
+==========================================
+[OK] File JSON ditemukan
+[OK] Struktur dan kualitas data valid
+[OK] Base currency: IDR
+[OK] Tanggal data: 2026-12-13
+[INFO] Mengubah JSON menjadi CSV...
+[OK] CSV berhasil dibuat
+
+==========================================
+ CLEANING SELESAI
+==========================================
+Total record CSV: 170
+CSV       : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/exchange_rates.csv
+Statistik : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/statistics.txt
+Laporan   : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/cleaning_report.txt
+==========================================
+[3/3] Loading data for dashboard...
+[SUCCESS] Pipeline berhasil
+CSV: /home/vboxuser/Proyek_UAS_WSOJ/data/clean/latest/exchange_rates.csv
+PIPELINE FINISHED: 2026-12-13 19:06:42
+========================================
+
+========================================
+PIPELINE START: 2026-12-13 19:20:41
+========================================
+[1/3] Extracting data...
+================================
+DATA INGESTION
+Tanggal: 2026-12-13
+================================
+[OK] Koneksi jaringan tersedia
+Connection to open-rates.currencyfreaks.com (2.29.135.179) 443 port [tcp/https] succeeded!
+[OK] Port tersedia
+[BERHASIL!] Server API dapat diakses
+[INFO] Mengambil data...
+[OK] Data berhasil diambil
+EXTRACT SELESAI
+Jumlah mata uang: 170
+Mata uang dasar: IDR
+Tanggal data: 2026-12-13
+Lokasi file: /home/vboxuser/Proyek_UAS_WSOJ/data/raw/2026-12-13/currency.json
+DATA INGESTION SELESAI
+[2/3] Transforming data...
+==========================================
+ DATA CLEANING & TRANSFORMATION
+==========================================
+[OK] File JSON ditemukan
+[OK] Struktur dan kualitas data valid
+[OK] Base currency: IDR
+[OK] Tanggal data: 2026-12-13
+[INFO] Mengubah JSON menjadi CSV...
+[OK] CSV berhasil dibuat
+
+==========================================
+ CLEANING SELESAI
+==========================================
+Total record CSV: 170
+CSV       : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/exchange_rates.csv
+Statistik : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/statistics.txt
+Laporan   : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/cleaning_report.txt
+==========================================
+[3/3] Loading data for dashboard...
+[SUCCESS] Pipeline berhasil
+CSV: /home/vboxuser/Proyek_UAS_WSOJ/data/clean/latest/exchange_rates.csv
+PIPELINE FINISHED: 2026-12-13 19:20:46
+========================================
+
+========================================
+PIPELINE START: 2026-12-13 19:25:49
+========================================
+[1/3] Extracting data...
+================================
+DATA INGESTION
+Tanggal: 2026-12-13
+================================
+[OK] Koneksi jaringan tersedia
+Connection to open-rates.currencyfreaks.com (2.29.135.179) 443 port [tcp/https] succeeded!
+[OK] Port tersedia
+[BERHASIL!] Server API dapat diakses
+[INFO] Mengambil data...
+[OK] Data berhasil diambil
+EXTRACT SELESAI
+Jumlah mata uang: 170
+Mata uang dasar: IDR
+Tanggal data: 2026-12-13
+Lokasi file: /home/vboxuser/Proyek_UAS_WSOJ/data/raw/2026-12-13/currency.json
+DATA INGESTION SELESAI
+[2/3] Transforming data...
+==========================================
+ DATA CLEANING & TRANSFORMATION
+==========================================
+[OK] File JSON ditemukan
+[OK] Struktur dan kualitas data valid
+[OK] Base currency: IDR
+[OK] Tanggal data: 2026-12-13
+[INFO] Mengubah JSON menjadi CSV...
+[OK] CSV berhasil dibuat
+
+==========================================
+ CLEANING SELESAI
+==========================================
+Total record CSV: 170
+CSV       : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/exchange_rates.csv
+Statistik : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/statistics.txt
+Laporan   : /home/vboxuser/Proyek_UAS_WSOJ/data/clean/2026-12-13/cleaning_report.txt
+==========================================
+[3/3] Loading data for dashboard...
+[SUCCESS] Pipeline berhasil
+CSV: /home/vboxuser/Proyek_UAS_WSOJ/data/clean/latest/exchange_rates.csv
+PIPELINE FINISHED: 2026-12-13 19:25:54
+========================================
