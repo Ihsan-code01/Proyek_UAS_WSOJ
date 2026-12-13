@@ -1,0 +1,18 @@
+#!/bin/bash
+
+REPO_DIR="$(git rev-parse --show-toplevel)"
+WEB_TARGET="/var/www/html"
+HOOK_LOG="$REPO_DIR/logs/auto_deploy.log"
+
+mkdir -p "$REPO_DIR/logs"
+mkdir -p "$WEB_TARGET"
+
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] Auto-deploy berjalan setelah git merge..." >> "$HOOK_LOG"
+
+cp -f "$REPO_DIR/index.html" "$WEB_TARGET/index.html"
+[ -d "$REPO_DIR/data" ] && cp -rf "$REPO_DIR/data" "$WEB_TARGET/"
+
+chown -R www-data:www-data "$WEB_TARGET/index.html" 2>/dev/null
+[ -d "$WEB_TARGET/data" ] && chown -R www-data:www-data "$WEB_TARGET/data" 2>/dev/null
+
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] Auto-deploy selesai ke $WEB_TARGET" >> "$HOOK_LOG"
