@@ -52,8 +52,9 @@ if ! jq -e '
     echo "[ERROR] Struktur JSON tidak sesuai"
     exit 1
 fi
-
 echo "[OK] Data berhasil diambil"
+
+echo "EXTRACT SELESAI"
 echo "Jumlah mata uang: $(jq '.rates | length' "$OUTPUT")"
 echo "Mata uang dasar: $(jq -r '.base' "$OUTPUT")"
 echo "Tanggal data: $(jq -r '.date' "$OUTPUT")"
