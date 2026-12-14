@@ -66,3 +66,8 @@ echo "[SUCCESS] Pipeline berhasil"
 echo "CSV: $LATEST_DIR/exchange_rates.csv"
 echo "PIPELINE FINISHED: $(date '+%F %T')"
 echo "========================================"
+
+#6. Push tiap update ke github
+git add data/clean/latest/
+git commit -m "Update exchange rates"
+git push -u origin data-engineer
